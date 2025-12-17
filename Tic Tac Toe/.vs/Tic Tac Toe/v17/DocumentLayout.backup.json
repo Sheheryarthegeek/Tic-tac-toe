@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SHU\\Semester 1\\Programming Fundamentals\\Final Project\\Tic Tac Toe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{82BE9073-E5E9-48A0-97FC-52180C82641F}|Tic Tac Toe\\Tic Tac Toe.vcxproj|D:\\SHU\\Semester 1\\Programming Fundamentals\\Final Project\\Tic Tac Toe\\Tic Tac Toe\\Tic Tac Toe.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{82BE9073-E5E9-48A0-97FC-52180C82641F}|Tic Tac Toe\\Tic Tac Toe.vcxproj|solutionrelative:Tic Tac Toe\\Tic Tac Toe.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Tic Tac Toe.cpp",
+              "DocumentMoniker": "D:\\SHU\\Semester 1\\Programming Fundamentals\\Final Project\\Tic Tac Toe\\Tic Tac Toe\\Tic Tac Toe.cpp",
+              "RelativeDocumentMoniker": "Tic Tac Toe\\Tic Tac Toe.cpp",
+              "ToolTip": "D:\\SHU\\Semester 1\\Programming Fundamentals\\Final Project\\Tic Tac Toe\\Tic Tac Toe\\Tic Tac Toe.cpp",
+              "RelativeToolTip": "Tic Tac Toe\\Tic Tac Toe.cpp",
+              "ViewState": "AgIAAOgAAAAAQzMzMzMrwO4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-17T03:00:47.104Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
